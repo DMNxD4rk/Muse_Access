@@ -2,13 +2,13 @@
 
 Personal portfolio for Siddharth Rana (BA LLB (Hons), Bennett University,
 2023–2028): law + AI strategy. Multi-page portfolio (Home, Work, Study,
-Idea, Contact, Privacy, Terms, Refund).
+Idea, Contact, Privacy, Terms).
 
 Deployable copy of the built client of Space "Portfolio Multi-page"
-(v14). Fonts are loaded from Google Fonts (fonts.gstatic.com) because the
-self-hosted woff2 files cannot be pushed through the GitHub connector's
-UTF-8-only snapshot push; the font files themselves are unchanged in
-family and weight.
+(v15; Refund & Cancellation page removed). Fonts are loaded from Google
+Fonts (fonts.gstatic.com) because the self-hosted woff2 files cannot be
+pushed through the GitHub connector's UTF-8-only snapshot push; the font
+files themselves are unchanged in family and weight.
 
 Note: the contact form's backend (Hatch server actions + SQLite) does not
 run on this static hosting. Pages render fully; submitting the contact
